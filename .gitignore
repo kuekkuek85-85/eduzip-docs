@@ -1,0 +1,6 @@
+node_modules/
+out/
+*.log
+
+# 개인정보가 포함된 원본 예시 파일 + 치환 규칙(build-templates.mjs 입력용, 런타임 불필요)
+templates/_source-*

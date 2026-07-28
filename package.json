@@ -1,0 +1,15 @@
+{
+  "name": "eduzip-docs",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "에듀집 등록 문서 자동화 — 개인정보 처리방침·필수기준 체크리스트 HWPX 생성",
+  "scripts": {
+    "build:templates": "node scripts/build-templates.mjs",
+    "fill": "node scripts/fill.mjs fixtures/sample-values.json"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.10.1",
+    "fflate": "^0.8.2"
+  }
+}
